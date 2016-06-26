@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Release on nCine</title>
+    <link>https://ncine.github.io/tags/release/</link>
+    <description>Recent content in Release on nCine</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</copyright>
+    <lastBuildDate>Tue, 19 May 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://ncine.github.io/tags/release/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Release 2020.05</title>
+      <link>https://ncine.github.io/news/2020-05-19-release-202005/</link>
+      <pubDate>Tue, 19 May 2020 00:00:00 +0000</pubDate>
+      
+      <guid>https://ncine.github.io/news/2020-05-19-release-202005/</guid>
+      <description>&lt;p&gt;A new release has been just finalised: &lt;a href=&#34;https://github.com/nCine/nCine/releases/tag/2020.05&#34;  target=&#34;_blank&#34; rel=&#34;noreferrer&#34; data-new-tab-note=&#34;opens in a new tab&#34;&gt;nCine 2020.05&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Some of its highlights are covered by the following video:&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Release 2019.10</title>
+      <link>https://ncine.github.io/news/2019-10-21-release-201910/</link>
+      <pubDate>Mon, 21 Oct 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://ncine.github.io/news/2019-10-21-release-201910/</guid>
+      <description>&lt;p&gt;The culmination of five months of work is finally here: &lt;a href=&#34;https://github.com/nCine/nCine/releases/tag/2019.10&#34;  target=&#34;_blank&#34; rel=&#34;noreferrer&#34; data-new-tab-note=&#34;opens in a new tab&#34;&gt;nCine 2019.10&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Some of the highlights for this release are:&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
